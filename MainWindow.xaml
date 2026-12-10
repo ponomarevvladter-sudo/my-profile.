@@ -1,0 +1,7 @@
+<Window x:Class="FilmotekaApp.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Фильмотека" Height="620" Width="1050" WindowStartupLocation="CenterScreen">
+<DockPanel Margin="12"><StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Margin="0,0,0,10">
+<TextBlock Text="Раздел:" VerticalAlignment="Center" Margin="0,0,8,0"/>
+<ComboBox x:Name="TableBox" Width="190" SelectedIndex="0" SelectionChanged="TableBox_SelectionChanged"><ComboBoxItem Content="Фильмы"/><ComboBoxItem Content="Клиенты"/><ComboBoxItem Content="Библиотекари"/><ComboBoxItem Content="Журнал выдачи"/></ComboBox>
+<Button Content="Обновить" Width="100" Margin="10,0,0,0" Click="Refresh_Click"/>
+<TextBlock x:Name="StatusText" Margin="18,4,0,0" Foreground="DarkGreen"/>
+</StackPanel><DataGrid x:Name="DataGridView" AutoGenerateColumns="True" IsReadOnly="True" CanUserAddRows="False" AlternatingRowBackground="#FFEAF2F8"/></DockPanel></Window>
